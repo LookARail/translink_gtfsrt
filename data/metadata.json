@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-11-27T17:49:03.929Z",
+  "generated_at": "2026-12-04T16:42:08.376Z",
   "source_url": "https://gtfs-static.translink.ca/gtfs/google_transit.zip",
   "versions": [
-    {
-      "start_date": "2026-09-07",
-      "end_date": "2026-10-01",
-      "folder": "archive/2026-09-07__26SEP_20260925",
-      "added_at": "2026-09-26T12:37:16.577Z",
-      "feed_version": "26SEP_20260925"
-    },
     {
       "start_date": "2026-09-07",
       "end_date": "2026-10-08",
@@ -81,24 +74,31 @@
     },
     {
       "start_date": "2026-09-07",
-      "end_date": "2027-01-03",
-      "folder": ".",
+      "end_date": "2026-12-03",
+      "folder": "archive/2026-09-07__26SEP_20261127",
       "added_at": "2026-11-27T17:49:03.880Z",
       "feed_version": "26SEP_20261127"
+    },
+    {
+      "start_date": "2026-09-07",
+      "end_date": "2027-01-03",
+      "folder": ".",
+      "added_at": "2026-12-04T16:42:08.357Z",
+      "feed_version": "26SEP_20261204"
     }
   ],
   "current": {
     "start_date": "2026-09-07",
     "end_date": "2027-01-03",
     "folder": ".",
-    "feed_version": "26SEP_20261127"
+    "feed_version": "26SEP_20261204"
   },
   "stats": {
     "routes": 238,
-    "trips": 63224,
-    "stops": 8935,
+    "trips": 63237,
+    "stops": 8934,
     "shapes": 1073,
-    "stop_times_trips": 63223,
+    "stop_times_trips": 63236,
     "stop_times_route_files": 237,
     "total_versions": 12
   },

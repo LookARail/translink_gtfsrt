@@ -3389,6 +3389,12 @@
     "stop_lat": 49.262579,
     "stop_lon": -123.087643
   },
+  "928": {
+    "stop_id": "928",
+    "stop_name": "Westbound W Broadway @ Ontario St",
+    "stop_lat": 49.263101,
+    "stop_lon": -123.105291
+  },
   "929": {
     "stop_id": "929",
     "stop_name": "Westbound W Broadway @ Columbia St",
@@ -3914,8 +3920,8 @@
   "1060": {
     "stop_id": "1060",
     "stop_name": "Southbound Renfrew St @ E 20 Ave",
-    "stop_lat": 49.252041,
-    "stop_lon": -123.044456
+    "stop_lat": 49.252031,
+    "stop_lon": -123.044449
   },
   "1061": {
     "stop_id": "1061",
@@ -5450,8 +5456,8 @@
   "1377": {
     "stop_id": "1377",
     "stop_name": "Northbound Gore Ave @ E Georgia St",
-    "stop_lat": 49.278838,
-    "stop_lon": -123.097008
+    "stop_lat": 49.27889,
+    "stop_lon": -123.097014
   },
   "1378": {
     "stop_id": "1378",
@@ -32627,18 +32633,6 @@
     "stop_lat": 49.159386,
     "stop_lon": -122.624158
   },
-  "7338": {
-    "stop_id": "7338",
-    "stop_name": "Westbound 86A Cres @ Telegraph Trail",
-    "stop_lat": 49.157661,
-    "stop_lon": -122.625881
-  },
-  "7339": {
-    "stop_id": "7339",
-    "stop_name": "Westbound 86A Cres @ 215 St",
-    "stop_lat": 49.159214,
-    "stop_lon": -122.628096
-  },
   "7340": {
     "stop_id": "7340",
     "stop_name": "Northbound 212 St @ 86A Cres",
@@ -45020,8 +45014,8 @@
   "11252": {
     "stop_id": "11252",
     "stop_name": "Marine Drive Station @ Bay 2",
-    "stop_lat": 49.209383,
-    "stop_lon": -123.116116
+    "stop_lat": 49.209408,
+    "stop_lon": -123.116029
   },
   "11253": {
     "stop_id": "11253",
@@ -46888,12 +46882,6 @@
     "stop_name": "29th Avenue Station @ Bay 5",
     "stop_lat": 49.244392,
     "stop_lon": -123.044987
-  },
-  "11764": {
-    "stop_id": "11764",
-    "stop_name": "Surrey Central Station @ Bay 5A",
-    "stop_lat": 49.189461,
-    "stop_lon": -122.849708
   },
   "11765": {
     "stop_id": "11765",
@@ -52487,11 +52475,17 @@
     "stop_lat": 49.284204,
     "stop_lon": -123.111785
   },
-  "13202": {
-    "stop_id": "13202",
-    "stop_name": "Westbound W Broadway @ Quebec St",
-    "stop_lat": 49.263072,
-    "stop_lon": -123.103772
+  "13203": {
+    "stop_id": "13203",
+    "stop_name": "Surrey Central Station @ Bay 5A",
+    "stop_lat": 49.190655,
+    "stop_lon": -122.849688
+  },
+  "13204": {
+    "stop_id": "13204",
+    "stop_name": "Eastbound E 49th Ave @ Knight St",
+    "stop_lat": 49.225206,
+    "stop_lon": -123.076394
   },
   "99901": {
     "stop_id": "99901",
