@@ -2432,8 +2432,8 @@
   "703": {
     "stop_id": "703",
     "stop_name": "Westbound Kingsway @ Gladstone St",
-    "stop_lat": 49.243838,
-    "stop_lon": -123.062124
+    "stop_lat": 49.243902,
+    "stop_lon": -123.062251
   },
   "704": {
     "stop_id": "704",
@@ -19622,8 +19622,8 @@
   "4659": {
     "stop_id": "4659",
     "stop_name": "Westbound Marine Dr @ Capilano River",
-    "stop_lat": 49.326544,
-    "stop_lon": -123.130004
+    "stop_lat": 49.326584,
+    "stop_lon": -123.130097
   },
   "4660": {
     "stop_id": "4660",
@@ -32399,12 +32399,6 @@
     "stop_lat": 49.169324,
     "stop_lon": -122.657186
   },
-  "7295": {
-    "stop_id": "7295",
-    "stop_name": "Southbound 204 St @ 90A Ave",
-    "stop_lat": 49.166701,
-    "stop_lon": -122.657121
-  },
   "7296": {
     "stop_id": "7296",
     "stop_name": "Northbound 204 St @ 88 Ave",
@@ -32452,12 +32446,6 @@
     "stop_name": "Southbound 210 St @ 95A Ave",
     "stop_lat": 49.175681,
     "stop_lon": -122.639111
-  },
-  "7304": {
-    "stop_id": "7304",
-    "stop_name": "Southbound 210 St @ 93A Ave",
-    "stop_lat": 49.172184,
-    "stop_lon": -122.638887
   },
   "7305": {
     "stop_id": "7305",
@@ -42179,6 +42167,12 @@
     "stop_lat": 49.18861,
     "stop_lon": -122.940844
   },
+  "10450": {
+    "stop_id": "10450",
+    "stop_name": "Westbound Thunderbird Blvd @ Larkin Dr",
+    "stop_lat": 49.259061,
+    "stop_lon": -123.249148
+  },
   "10451": {
     "stop_id": "10451",
     "stop_name": "Southbound West Mall @ Hawthorn Lane",
@@ -46478,8 +46472,8 @@
   "11676": {
     "stop_id": "11676",
     "stop_name": "Southbound Lions Gate Bridge Onramp @ Marine Dr",
-    "stop_lat": 49.326637,
-    "stop_lon": -123.128681
+    "stop_lat": 49.326433,
+    "stop_lon": -123.129003
   },
   "11678": {
     "stop_id": "11678",
@@ -47807,6 +47801,18 @@
     "stop_lat": 49.225053,
     "stop_lon": -122.677101
   },
+  "12007": {
+    "stop_id": "12007",
+    "stop_name": "Eastbound Thunderbird Blvd @ Eagles Dr",
+    "stop_lat": 49.259395,
+    "stop_lon": -123.247674
+  },
+  "12008": {
+    "stop_id": "12008",
+    "stop_name": "Southbound East Mall @ Eagles Dr",
+    "stop_lat": 49.258079,
+    "stop_lon": -123.24443
+  },
   "12009": {
     "stop_id": "12009",
     "stop_name": "Eastbound Ross Dr @ Birney Ave",
@@ -47818,6 +47824,12 @@
     "stop_name": "Westbound Ross Dr @ Birney Ave",
     "stop_lat": 49.251694,
     "stop_lon": -123.237733
+  },
+  "12013": {
+    "stop_id": "12013",
+    "stop_name": "Northbound East Mall @ Eagles Dr",
+    "stop_lat": 49.25836,
+    "stop_lon": -123.244207
   },
   "12015": {
     "stop_id": "12015",
@@ -52486,6 +52498,30 @@
     "stop_name": "Eastbound E 49th Ave @ Knight St",
     "stop_lat": 49.225206,
     "stop_lon": -123.076394
+  },
+  "13205": {
+    "stop_id": "13205",
+    "stop_name": "Southbound 210 St @ 93B Ave",
+    "stop_lat": 49.173043,
+    "stop_lon": -122.638945
+  },
+  "13206": {
+    "stop_id": "13206",
+    "stop_name": "Southbound 204 St @ 90A Ave",
+    "stop_lat": 49.167377,
+    "stop_lon": -122.657135
+  },
+  "13207": {
+    "stop_id": "13207",
+    "stop_name": "Westbound Sanderson Way @ Matthissi Place",
+    "stop_lat": 49.247586,
+    "stop_lon": -123.005696
+  },
+  "13208": {
+    "stop_id": "13208",
+    "stop_name": "Northbound Matheson Cres @ Naples Way",
+    "stop_lat": 49.20911,
+    "stop_lon": -123.029441
   },
   "99901": {
     "stop_id": "99901",
