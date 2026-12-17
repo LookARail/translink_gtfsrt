@@ -1,17 +1,18 @@
 {
-  "generated_at": "2026-12-17T00:34:40.062484Z",
+  "generated_at": "2026-12-17T22:28:50.859218Z",
   "retention_days": 60,
   "cleanup_results": {
-    "deleted_count": 1,
-    "remaining_count": 50
+    "deleted_count": 0,
+    "remaining_count": 51
   },
   "available_recordings": {
-    "count": 50,
+    "count": 51,
     "date_range": {
-      "newest": "2026-12-15",
+      "newest": "2026-12-16",
       "oldest": "2026-10-19"
     },
     "by_date": {
+      "2026-12-16": "2026-12-16.json",
       "2026-12-15": "2026-12-15.json",
       "2026-12-14": "2026-12-14.json",
       "2026-12-13": "2026-12-13.json",
