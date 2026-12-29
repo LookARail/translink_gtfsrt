@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T02:06:44.408741Z",
+  "generated_at": "2026-12-29T23:56:36.288895Z",
   "retention_days": 60,
   "cleanup_results": {
-    "deleted_count": 2,
+    "deleted_count": 0,
     "remaining_count": 49
   },
   "available_recordings": {
